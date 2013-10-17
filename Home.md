@@ -1,23 +1,28 @@
-![PocketSharp](https://raw.github.com/ceee/PocketSharp/master/PocketSharp.Website/Assets/Images/github-header.png)
-
-**PocketSharp** is a C#.NET class library, that integrates the [Pocket API v3](http://getpocket.com/developer).
-
-**Website:** [pocketsharp.frontendplay.com](http://pocketsharp.frontendplay.com/)
-<br>
-**NuGet:** [nuget.org/packages/PocketSharp](https://www.nuget.org/packages/PocketSharp/)
-
-
 ## Install using NuGet
 
 ```
 Install-Package PocketSharp
 ```
 
-## Components
+## Getting Started
 
-- [Get](#get) - Retrieve and search for items
-- [Modify](#modify) - Modify items and its tags
-- [Add](#add) - Add new items
-- [Authentication](#account-authentication) - Authenticate users
-- [Registration](#account-registration) - Register new users
-- [Statistics](#statistics) - Retrieve account statistics
+- [Create an Instance](https://github.com/ceee/PocketSharp/wiki/Create-an-instance)
+- [Usage Example](https://github.com/ceee/PocketSharp/wiki/Usage-Example)
+- [Async Support](https://github.com/ceee/PocketSharp/wiki/Async-Support)
+
+### Account
+
+- [Authentication](https://github.com/ceee/PocketSharp/wiki/Account-Authentication)
+- [Registration](https://github.com/ceee/PocketSharp/wiki/Account-Registration)
+
+### Articles
+
+- [Get Articles](https://github.com/ceee/PocketSharp/wiki/Get)
+- [Modify Articles](https://github.com/ceee/PocketSharp/wiki/Modify)
+- [Add Articles](https://github.com/ceee/PocketSharp/wiki/Add)
+- [Read Article Content](https://github.com/ceee/PocketSharp/wiki/Read)
+
+### Misc
+
+- [Get Statistics](https://github.com/ceee/PocketSharp/wiki/Statistics)
+- [What's next](https://github.com/ceee/PocketSharp/wiki/What's-next)
