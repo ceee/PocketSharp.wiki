@@ -1,6 +1,6 @@
 PocketSharp 2.0 implements a new **Reader API**.
 
-This API does not use the official (and private) Article View API by Pocket. It is based on a custom PCL port of NReadability and SgmlReader, which are included in the solution.
+This API does _not _use the official (and private) Article View API by Pocket. It is based on a custom PCL port of NReadability and SgmlReader, which are included in the solution.
 
 ### What's it all about?
 
