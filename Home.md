@@ -1,10 +1,10 @@
-## Install using NuGet
+### Install using NuGet
 
 ```
 Install-Package PocketSharp
 ```
 
-## Getting Started
+### Getting Started
 
 - [Create an Instance](https://github.com/ceee/PocketSharp/wiki/Create-an-instance)
 - [Usage Example](https://github.com/ceee/PocketSharp/wiki/Usage-Example)
