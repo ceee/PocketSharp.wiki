@@ -27,11 +27,20 @@ PocketReader reader = new PocketReader();
 Don't forget exception handling in case a website is down or not accessible.
 
 ```csharp
-PocketArticle article = await reader.Read(myPocketItem);
-// PocketArticle: {
-//   int PocketItemID
-//   string Content
-//   string Title
-//   string NextPageUrl
-// }
+PocketArticle article;
+
+try
+{
+  article = await reader.Read(myPocketItem);
+  // PocketArticle: {
+  //   int PocketItemID
+  //   string Content
+  //   string Title
+  //   string NextPageUrl
+  // }
+}
+catch (PocketException exc)
+{
+  // handle exception
+}
 ```
