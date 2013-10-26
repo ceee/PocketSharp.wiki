@@ -25,4 +25,3 @@ Install-Package PocketSharp
 ### Misc
 
 - [Get Statistics](https://github.com/ceee/PocketSharp/wiki/Statistics)
-- [What's next](https://github.com/ceee/PocketSharp/wiki/What's-next)
