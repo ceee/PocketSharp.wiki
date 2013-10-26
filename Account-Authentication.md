@@ -26,11 +26,11 @@ Call `Task<PocketUser> GetUser(string requestCode = null)`
 ```csharp
 PocketUser user = await _client.GetUser();
 // PocketUser:
-//  [AccessCode] fa8bfc16-69b3-4d22-7db7-84a58d
+//  [Code] fa8bfc16-69b3-4d22-7db7-84a58d
 //  [Username] myUsername
 ```
 
-Again, the received _access code_ is stored internally.
+Again, the received _access code_ (PocketUser.Code) is stored internally.
 Note that `GetUser` can only be called with an existing _request code_. If you need to re-authenticate a user, start again with Step 1).
 
 #### Important
