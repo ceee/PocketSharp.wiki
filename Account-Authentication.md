@@ -24,7 +24,7 @@ Next you need to redirect the user to the `authenticationUri`, which displays a 
 Call `Task<PocketUser> GetUser(string requestCode = null)`
 
 ```csharp
-string accessCode = await _client.GetUser();
+PocketUser user = await _client.GetUser();
 // PocketUser:
 //  [AccessCode] fa8bfc16-69b3-4d22-7db7-84a58d
 //  [Username] myUsername
