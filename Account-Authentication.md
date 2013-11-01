@@ -18,7 +18,7 @@ The _request code_ is stored internally, but you can also provide it as param in
 #### 2) Redirect to Pocket
 Next you need to redirect the user to the `authenticationUri`, which displays a prompt to grant permissions for the application (see image). After the user granted or denied, he/she is redirected to the `callbackUri`.
 
-![authentication screen](https://raw.github.com/ceee/PocketSharp/master/PocketSharp/authentication-screen.png)
+![authentication screen](https://raw.github.com/ceee/PocketSharp/master/Assets/authentication-screen.png)
 
 #### 3) Get Access Code and Username
 Call `Task<PocketUser> GetUser(string requestCode = null)`
