@@ -2,6 +2,7 @@
 
 ```
 Install-Package PocketSharp
+Install-Package PocketSharp.Reader
 ```
 
 ### Getting Started
