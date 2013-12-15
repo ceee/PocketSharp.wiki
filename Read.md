@@ -1,6 +1,6 @@
-PocketSharp 2.0 implements a new **Reader API**.
-
 This API does _not _use the official (and private) Article View API by Pocket. It is based on a custom PCL port of NReadability and SgmlReader, which are included in the solution.
+
+PocketSharp.Reader is an additional NuGet package `PocketSharp.Reader`.
 
 ### What's it all about?
 
@@ -17,7 +17,7 @@ using PocketSharp;
 using PocketSharp.Models;
 ```
 
-The `PocketReader` is a seperated class with it's own `HttpClient`. Create an instance of it:
+Create an instance of the PocketReader:
 
 ```csharp
 PocketReader reader = new PocketReader();
