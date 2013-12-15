@@ -31,7 +31,7 @@ List<PocketItem> items = await _client.Get(count: 10, offset: 20, sort: Sort.old
 Get item by ID:
 
 ```csharp
-PocketItem item = await _client.Get(1298198);
+PocketItem item = await _client.Get("1298198");
 ```
 
 Find items by a tag:
