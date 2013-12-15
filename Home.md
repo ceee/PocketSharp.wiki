@@ -20,6 +20,7 @@ Install-Package PocketSharp.Reader
 
 - [Get Articles](https://github.com/ceee/PocketSharp/wiki/Get)
 - [Modify Articles](https://github.com/ceee/PocketSharp/wiki/Modify)
+- [Send multiple actions](https://github.com/ceee/PocketSharp/wiki/Send-Multiple-Actions)
 - [Add Articles](https://github.com/ceee/PocketSharp/wiki/Add)
 - [Read Article Content](https://github.com/ceee/PocketSharp/wiki/Read)
 
