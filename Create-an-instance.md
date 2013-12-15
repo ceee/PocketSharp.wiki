@@ -9,6 +9,10 @@ PocketClient(string consumerKey, string accessCode = null, Uri callbackUri = nul
 `accessCode`: Provide an access code if the user is already authenticated
 <br>
 `callbackUri`: The callback URL is called by Pocket after authentication
+<br>
+`handler`: Use a custom HttpMessageHandler
+<br>
+`timeout`:Request timeout (in seconds)
 
 Example:
 
