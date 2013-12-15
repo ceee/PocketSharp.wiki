@@ -10,7 +10,6 @@ Install-Package PocketSharp.Reader
 - [Create an Instance](https://github.com/ceee/PocketSharp/wiki/Create-an-instance)
 - [Usage Example](https://github.com/ceee/PocketSharp/wiki/Usage-Example)
 - [Async Support](https://github.com/ceee/PocketSharp/wiki/Async-Support)
-- [PreRequest actions and debugging information](https://github.com/ceee/PocketSharp/wiki/PreRequest-actions-and-debugging-information)
 
 ### Account
 
@@ -28,3 +27,4 @@ Install-Package PocketSharp.Reader
 ### Misc
 
 - [Get Statistics](https://github.com/ceee/PocketSharp/wiki/Statistics)
+- [PreRequest actions and debugging information](https://github.com/ceee/PocketSharp/wiki/PreRequest-actions-and-debugging-information)
