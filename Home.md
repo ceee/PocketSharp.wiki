@@ -4,6 +4,11 @@
 Install-Package PocketSharp
 ```
 
+### Where's the Article View API?
+
+PocketSharp doesn't include PocketSharp.Reader (an article view implementation) anymore.<br>
+**PocketSharp.Reader is now [ReadSharp](https://github.com/ceee/ReadSharp) and hosted without PocketSharp.**
+
 ### Getting Started
 
 - [Create an Instance](https://github.com/ceee/PocketSharp/wiki/Create-an-instance)
@@ -26,8 +31,3 @@ Install-Package PocketSharp
 
 - [Get Statistics](https://github.com/ceee/PocketSharp/wiki/Statistics)
 - [PreRequest actions and debugging information](https://github.com/ceee/PocketSharp/wiki/PreRequest-actions-and-debugging-information)
-
-### Where's the Article View API?
-
-PocketSharp doesn't include PocketSharp.Reader (an article view implementation) anymore.<br>
-**PocketSharp.Reader is now [ReadSharp](https://github.com/ceee/ReadSharp) and hosted without PocketSharp.**
