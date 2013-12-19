@@ -2,7 +2,6 @@
 
 ```
 Install-Package PocketSharp
-Install-Package PocketSharp.Reader
 ```
 
 ### Getting Started
@@ -22,9 +21,13 @@ Install-Package PocketSharp.Reader
 - [Modify Articles](https://github.com/ceee/PocketSharp/wiki/Modify)
 - [Send multiple actions](https://github.com/ceee/PocketSharp/wiki/Send-Multiple-Actions)
 - [Add Articles](https://github.com/ceee/PocketSharp/wiki/Add)
-- [Read Article Content](https://github.com/ceee/PocketSharp/wiki/Read)
 
 ### Misc
 
 - [Get Statistics](https://github.com/ceee/PocketSharp/wiki/Statistics)
 - [PreRequest actions and debugging information](https://github.com/ceee/PocketSharp/wiki/PreRequest-actions-and-debugging-information)
+
+### Where's the Article View API?
+
+PocketSharp doesn't include PocketSharp.Reader (an article view implementation) anymore.<br>
+**PocketSharp.Reader is now [ReadSharp](https://github.com/ceee/ReadSharp) and hosted without PocketSharp.**
