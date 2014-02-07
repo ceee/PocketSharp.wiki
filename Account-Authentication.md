@@ -17,7 +17,7 @@ The _request code_ is stored internally, but you can also provide it as param in
 
 **Registration**
 
-If you want to register a user, you have to follow the same authentication process as described here, but replace the `GenerateAuthenticationUri` method with the `GenerateRegistrationUri` method.
+If you want to register a user, you have to follow the same authentication process as described here, but replace the `GenerateAuthenticationUri` method with the `GenerateRegistrationUri` method (available since `3.1.0`).
 
 After redirecting to the generated URI, the user can signup and will be promped to the auth screen afterwards (as described in Step 2).
 
