@@ -15,6 +15,12 @@ Uri authenticationUri = _client.GenerateAuthenticationUri();
 
 The _request code_ is stored internally, but you can also provide it as param in `GenerateAuthenticationUri(string requestCode = null)`.
 
+**Registration**
+
+If you want to register a user, you have to follow the same authentication process as described here, but replace the `GenerateAuthenticationUri` method with the `GenerateRegistrationUri` method.
+
+After redirecting to the generated URI, the user can signup and will be promped to the auth screen afterwards (as described in Step 2).
+
 #### 2) Redirect to Pocket
 Next you need to redirect the user to the `authenticationUri`, which displays a prompt to grant permissions for the application (see image). After the user granted or denied, he/she is redirected to the `callbackUri`.
 
