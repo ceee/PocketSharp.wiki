@@ -4,14 +4,6 @@
 Install-Package PocketSharp
 ```
 
-### Where's the Article View API?
-
-PocketSharp doesn't include PocketSharp.Reader (an article view implementation) anymore.<br>
-**PocketSharp.Reader is now [ReadSharp](https://github.com/ceee/ReadSharp) and hosted without PocketSharp.**
-
-If you want to use the official API by Pocket, you have to request access to it.<br>
-Afterwards you can use the acess information to query the endpoint with PocketSharp. Instructions [here](https://github.com/ceee/PocketSharp/wiki/Article-parser).
-
 ### Getting Started
 
 - [Create an Instance](https://github.com/ceee/PocketSharp/wiki/Create-an-instance)
@@ -29,6 +21,17 @@ Afterwards you can use the acess information to query the endpoint with PocketSh
 - [Modify Articles](https://github.com/ceee/PocketSharp/wiki/Modify)
 - [Send multiple actions](https://github.com/ceee/PocketSharp/wiki/Send-Multiple-Actions)
 - [Add Articles](https://github.com/ceee/PocketSharp/wiki/Add)
+
+### Parser
+
+PocketSharp doesn't include PocketSharp.Reader (an article view implementation) anymore.<br>
+**PocketSharp.Reader is now [ReadSharp](https://github.com/ceee/ReadSharp) and hosted without PocketSharp.**
+
+If you want to use the official API by Pocket, you have to request access to it.<br>
+Afterwards you can use the acess information to query the endpoint with PocketSharp. Instructions [here](https://github.com/ceee/PocketSharp/wiki/Article-parser).
+
+- [ReadSharp Parser](https://github.com/ceee/ReadSharp)
+- [Parse Articles with the Pocket API](https://github.com/ceee/PocketSharp/wiki/Article-parser)
 
 ### Misc
 
