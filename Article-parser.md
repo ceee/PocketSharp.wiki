@@ -1,0 +1,17 @@
+The Article View API by Pocket is private and therefore only accessible for users with granted permissions.<br>
+You can request access [here](http://getpocket.com/developer/docs/v3/article-view).
+
+As soon as you have access you can use the implementation by PocketSharp like the following:
+
+## 1) Provide the `parserUri` in the `PocketClient` constructor.
+
+var client = new PocketClient(
+  consumerKey: "[YOUR-CONSUMER-KEY]",
+  callbackUri: "[YOUR-CALLBACK-URI]",
+  parserUri: new Uri("...") // insert the URI here
+);
+
+_This is the most important part to consider, as without the Uri you can't access the private endpoint._
+
+## 2) Make a request!
+
