@@ -24,7 +24,7 @@ Install-Package PocketSharp
 
 ### Parser
 
-You can either use the open source [ReadSharp](https://github.com/ceee/ReadSharp) and hosted without PocketSharp.** parser or if you want to use the official API by Pocket, you have to request access to it.<br>
+You can either use the open source [ReadSharp](https://github.com/ceee/ReadSharp) parser or if you want to use the official API by Pocket, you have to request access to it.<br>
 Afterwards you can use the acess information to query the endpoint with PocketSharp. Instructions [here](https://github.com/ceee/PocketSharp/wiki/Article-parser).
 
 - [ReadSharp Parser](https://github.com/ceee/ReadSharp)
