@@ -5,18 +5,22 @@ As soon as you have access you can use the implementation by PocketSharp like th
 
 #### 1) Provide the `parserUri` in the `PocketClient` constructor.
 
-    var client = new PocketClient(
-      consumerKey: "[YOUR-CONSUMER-KEY]",
-      callbackUri: "[YOUR-CALLBACK-URI]",
-      parserUri: new Uri("...") // insert the URI here
-    );
+```csharp
+PocketClient client = new PocketClient(
+  consumerKey: "[YOUR-CONSUMER-KEY]",
+  callbackUri: "[YOUR-CALLBACK-URI]",
+  parserUri: new Uri("...") // insert the URI here
+);
+```
 
 _This is the most important part to consider, as without the Uri you can't access the private endpoint._
 
 #### 2) Make a request!
 
-    Uri uriFromArticle = new Uri("http://frontendplay.com/story/4015/string-indexer-for-text-resources-in-nancy");
-    PocketArticle article = await client.GetArticle(uriFromArticle);
+```csharp
+Uri uriFromArticle = new Uri("http://frontendplay.com/story/4015/string-indexer-for-text-resources-in-nancy");
+PocketArticle article = await client.GetArticle(uriFromArticle);
+```
 
 **GetArticle parameters**
 
