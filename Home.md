@@ -9,6 +9,9 @@ Install-Package PocketSharp
 PocketSharp doesn't include PocketSharp.Reader (an article view implementation) anymore.<br>
 **PocketSharp.Reader is now [ReadSharp](https://github.com/ceee/ReadSharp) and hosted without PocketSharp.**
 
+If you want to use the official API by Pocket, you have to request access to it.<br>
+Afterwards you can use the query the endpoint with PocketSharp. Instructions [here](https://github.com/ceee/PocketSharp/wiki/Article-parser).
+
 ### Getting Started
 
 - [Create an Instance](https://github.com/ceee/PocketSharp/wiki/Create-an-instance)
