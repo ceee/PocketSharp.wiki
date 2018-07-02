@@ -33,4 +33,4 @@ Afterwards you can use the access information to query the endpoint with PocketS
 ### Misc
 
 - [Get Statistics](https://github.com/ceee/PocketSharp/wiki/Statistics)
-- [PreRequest actions and debugging information](https://github.com/ceee/PocketSharp/wiki/PreRequest-actions-and-debugging-information)
+- [Pre-/After-Request actions and debugging information](https://github.com/ceee/PocketSharp/wiki/PreRequest-actions-and-debugging-information)
