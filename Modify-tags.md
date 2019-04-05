@@ -27,3 +27,9 @@ Renames a tag for the specified item:
 ```csharp
 bool isSuccess = await _client.RenameTag(myPocketItem, "oldTagName", "newTagName");
 ```
+
+Deletes a tag (therefore it is removed from all items):
+
+```csharp
+bool isSuccess = await _client.DeleteTag("tagName");
+```
