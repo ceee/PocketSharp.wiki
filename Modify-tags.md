@@ -22,10 +22,10 @@ Replaces all existing tags with new ones for the specified item:
 bool isSuccess = await _client.ReplaceTags(myPocketItem, new string[] { "css", "2013" });
 ```
 
-Renames a tag for the specified item:
+Renames a tag:
 
 ```csharp
-bool isSuccess = await _client.RenameTag(myPocketItem, "oldTagName", "newTagName");
+bool isSuccess = await _client.RenameTag("oldTagName", "newTagName");
 ```
 
 Deletes a tag (therefore it is removed from all items):
