@@ -21,6 +21,7 @@ Install-Package PocketSharp
 - [Modify Articles](https://github.com/ceee/PocketSharp/wiki/Modify)
 - [Send multiple actions](https://github.com/ceee/PocketSharp/wiki/Send-Multiple-Actions)
 - [Add Articles](https://github.com/ceee/PocketSharp/wiki/Add)
+- [Trending Articles](https://github.com/ceee/PocketSharp/wiki/Trending)
 
 ### Parser
 
