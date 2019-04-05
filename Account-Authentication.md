@@ -26,7 +26,7 @@ Next you need to redirect the user to the `authenticationUri`, which displays a 
 
 ![authentication screen](https://raw.github.com/ceee/PocketSharp/master/Assets/authentication-screen.png)
 
-#### 3) Get Access Code and Username
+#### 3) Get Access Code and account data
 Call `Task<PocketUser> GetUser(string requestCode = null)`
 
 ```csharp
@@ -34,6 +34,7 @@ PocketUser user = await _client.GetUser();
 // PocketUser:
 //  [Code] fa8bfc16-69b3-4d22-7db7-84a58d
 //  [Username] myUsername
+//  [...] other user data
 ```
 
 Again, the received _access code_ (PocketUser.Code) is stored internally.
