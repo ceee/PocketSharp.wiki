@@ -21,6 +21,7 @@ Install-Package PocketSharp
 - [Modify Articles](https://github.com/ceee/PocketSharp/wiki/Modify)
 - [Send multiple actions](https://github.com/ceee/PocketSharp/wiki/Send-Multiple-Actions)
 - [Add Articles](https://github.com/ceee/PocketSharp/wiki/Add)
+- [Get Article suggestions](https://github.com/ceee/PocketSharp/wiki/Article-Suggestions)
 - [Trending Articles and Topics](https://github.com/ceee/PocketSharp/wiki/Trending)
 
 ### Tags 
