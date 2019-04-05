@@ -23,6 +23,11 @@ Install-Package PocketSharp
 - [Add Articles](https://github.com/ceee/PocketSharp/wiki/Add)
 - [Trending Articles and Topics](https://github.com/ceee/PocketSharp/wiki/Trending)
 
+### Tags 
+
+- [Modify Tags](https://github.com/ceee/PocketSharp/wiki/Modify-Tags)
+
+
 ### Parser
 
 You can either use the open source [ReadSharp](https://github.com/ceee/ReadSharp) parser or if you want to use the official API by Pocket, you have to request access to it.<br>
