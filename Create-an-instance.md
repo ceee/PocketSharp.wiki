@@ -19,7 +19,7 @@ Example:
 ```csharp
 PocketClient _client = new PocketClient(
 	consumerKey: "123498237423498723498723",
-	callbackUri: new Uri("http://ceecore.com"),
+	callbackUri: new Uri("https://swcs.pro"),
 	accessCode: "097809-oi987-izi8-jk98-oiuu89"
 );
 ```
